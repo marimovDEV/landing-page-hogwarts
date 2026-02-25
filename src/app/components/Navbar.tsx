@@ -16,9 +16,10 @@ export function Navbar() {
 
   const navItems = [
     { label: "Asosiy", href: "#hero" },
-    { label: "Fanlar", href: "#subjects" },
-    { label: "Marketplace", href: "#marketplace" },
-    { label: "Statistika", href: "#analytics" },
+    { label: "Yo'nalishlar", href: "#directions" },
+    { label: "Fanlar", href: "#houses" },
+    { label: "Statistika", href: "#stats" },
+    { label: "Kurslar", href: "#free-courses" },
   ];
 
   return (
@@ -29,7 +30,7 @@ export function Navbar() {
           backdropFilter: backdropBlur,
           WebkitBackdropFilter: backdropBlur,
         }}
-        className="fixed top-0 left-0 right-0 z-40 border-b border-[#D4AF37]/10"
+        className="fixed top-0 left-0 right-0 z-40 border-b border-[#FFD700]/10"
       >
         <div className="container mx-auto px-6 py-4">
           <div className="flex items-center justify-between">
@@ -62,11 +63,11 @@ export function Navbar() {
                   initial={{ opacity: 0, y: -10 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: index * 0.1 }}
-                  className="relative text-[#F1F5F9] hover:text-[#D4AF37] transition-colors group"
+                  className="relative text-[#F1F5F9] hover:text-[#FFD700] transition-colors group"
                 >
                   {item.label}
                   <motion.div
-                    className="absolute -bottom-1 left-0 h-0.5 bg-[#D4AF37]"
+                    className="absolute -bottom-1 left-0 h-0.5 bg-[#FFD700]"
                     initial={{ width: 0 }}
                     whileHover={{ width: "100%" }}
                     transition={{ duration: 0.3 }}
@@ -83,11 +84,11 @@ export function Navbar() {
                 whileTap={{ scale: 0.95 }}
                 className="px-6 py-2 rounded-lg relative overflow-hidden group flex items-center justify-center"
                 style={{
-                  background: "linear-gradient(135deg, #D4AF37 0%, #F4E5A1 100%)",
+                  background: "linear-gradient(135deg, #FFD700 0%, #F4E5A1 100%)",
                   boxShadow: "0 0 20px rgba(212, 175, 55, 0.3)",
                 }}
               >
-                <span className="relative z-10 text-[#0B0F2F] font-semibold">
+                <span className="relative z-10 text-[#0F0F1A] font-bold">
                   Kirish
                 </span>
                 <motion.div
@@ -100,8 +101,9 @@ export function Navbar() {
             </div>
 
             <button
-              className="md:hidden text-[#FFD700]"
+              className="md:hidden text-[#FFD700] p-2 hover:bg-white/5 rounded-lg transition-colors"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
+              aria-label="Toggle menu"
             >
               <Menu size={28} />
             </button>
@@ -122,7 +124,7 @@ export function Navbar() {
       >
         <div className="p-6">
           <button
-            className="absolute top-6 right-6 text-[#D4AF37]"
+            className="absolute top-6 right-6 text-[#FFD700] p-2 hover:bg-white/5 rounded-full transition-colors"
             onClick={() => setIsMenuOpen(false)}
           >
             <X size={24} />
@@ -133,7 +135,7 @@ export function Navbar() {
               <a
                 key={item.href}
                 href={item.href}
-                className="block text-[#F1F5F9] hover:text-[#D4AF37] transition-colors text-lg"
+                className="block text-[#F1F5F9] hover:text-[#FFD700] transition-colors text-lg"
                 onClick={() => setIsMenuOpen(false)}
               >
                 {item.label}

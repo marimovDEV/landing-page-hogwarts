@@ -9,7 +9,7 @@ const prizes = [
         icon: Wallet,
         image: "/Users/ogabek/.gemini/antigravity/brain/3e47098d-c96e-45cf-9cdc-0071a5fe6671/cash_prize_reward_v2.png", // Fallback to placeholder if needed
         value: "1,000,000 - 10,000,000 so'm",
-        color: "#D4AF37",
+        color: "#FFD700",
     },
     {
         title: "Smartfonlar",
@@ -25,7 +25,7 @@ const prizes = [
         icon: GraduationCap,
         image: "https://images.unsplash.com/photo-1523240715639-9942f3fcd484?w=800&h=600&fit=crop",
         value: "100% G'oliblik Granti",
-        color: "#D4AF37",
+        color: "#FFD700",
     },
     {
         title: "Maxsus Kuboklar",
@@ -42,7 +42,7 @@ export function PrizeSection() {
     const isInView = useInView(ref, { once: true, amount: 0.2 });
 
     return (
-        <section id="prizes" className="py-24 relative overflow-hidden bg-[#050816]">
+        <section id="prizes" className="py-24 relative overflow-hidden bg-[#0F0F1A]">
             <div className="container mx-auto px-6">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
@@ -52,7 +52,7 @@ export function PrizeSection() {
                     <h2
                         className="text-4xl md:text-5xl font-bold mb-6"
                         style={{
-                            backgroundImage: "linear-gradient(135deg, #D4AF37 0%, #F4E5A1 100%)",
+                            backgroundImage: "linear-gradient(135deg, #FFD700 0%, #F4E5A1 100%)",
                             WebkitBackgroundClip: "text",
                             WebkitTextFillColor: "transparent",
                             backgroundClip: "text",

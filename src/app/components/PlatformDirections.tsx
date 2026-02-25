@@ -7,14 +7,14 @@ const directions = [
         title: "Milliy Olimpiada",
         description: "Adolatli test, Respublika miqyosidagi reyting va rasmiy sertifikatlar.",
         icon: Trophy,
-        color: "#FCA311",
+        color: "#FFD700",
         benefits: ["Avtomatik tekshiruv", "Real-time liderlar jadvali", "Qimmatbaho sovrinlar"],
     },
     {
         title: "Mentor Platforma",
         description: "Professional ustozlardan maxsus tayyorlov va individual mentorlik.",
         icon: GraduationCap,
-        color: "#3B82F6",
+        color: "#A855F7",
         benefits: ["Sertifikatlangan mentorlar", "Jonli darslar", "Shaxsiy o'sish rejasi"],
     },
     {
@@ -31,14 +31,14 @@ export function PlatformDirections() {
     const isInView = useInView(ref, { once: true, amount: 0.2 });
 
     return (
-        <section id="directions" className="py-24 relative overflow-hidden bg-[#0D1B2A]">
+        <section id="directions" className="py-24 relative overflow-hidden bg-[#0F0F1A]">
             <div className="container mx-auto px-6">
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={isInView ? { opacity: 1, y: 0 } : {}}
                     className="text-center mb-16"
                 >
-                    <h2 className="text-4xl md:text-5xl font-bold mb-6 text-[#FCA311]">
+                    <h2 className="text-4xl md:text-5xl font-bold mb-6 text-[#FFD700]">
                         Ekotizim Yo'nalishlari
                     </h2>
                     <p className="text-[#F1F5F9]/70 text-lg max-w-2xl mx-auto">
@@ -62,8 +62,8 @@ export function PlatformDirections() {
                                 <div
                                     className="relative h-full rounded-3xl p-8 backdrop-blur-xl border overflow-hidden flex flex-col"
                                     style={{
-                                        background: "rgba(255, 255, 255, 0.03)",
-                                        borderColor: "rgba(252, 163, 17, 0.1)",
+                                        background: "rgba(31, 31, 58, 0.3)",
+                                        borderColor: "rgba(255, 215, 0, 0.1)",
                                     }}
                                 >
                                     <div

@@ -12,7 +12,7 @@ const audiences = [
             "Qimmatbaho sovrinlar (iPhone, Cash)",
             "Portfolio uchun rasmiy sertifikat",
         ],
-        color: "#D4AF37",
+        color: "#FFD700",
         cta: "Sovrin yutishni boshlash",
     },
     {
@@ -36,7 +36,7 @@ const audiences = [
             "Prestig va nufuzni oshirish",
             "Metodik qo'llab-quvvatlash",
         ],
-        color: "#D4AF37",
+        color: "#FFD700",
         cta: "Hamkorlik qilish",
     },
 ];
@@ -56,7 +56,7 @@ export function TargetAudience() {
                     <h2
                         className="text-4xl md:text-5xl font-bold mb-6"
                         style={{
-                            backgroundImage: "linear-gradient(135deg, #D4AF37 0%, #F4E5A1 100%)",
+                            backgroundImage: "linear-gradient(135deg, #FFD700 0%, #F4E5A1 100%)",
                             WebkitBackgroundClip: "text",
                             WebkitTextFillColor: "transparent",
                             backgroundClip: "text",

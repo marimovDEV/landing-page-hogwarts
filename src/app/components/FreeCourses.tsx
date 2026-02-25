@@ -103,7 +103,7 @@ export function FreeCourses() {
         <div
           className="absolute inset-0"
           style={{
-            background: "linear-gradient(180deg, #0B0F2F 0%, #1a1f4f 50%, #0B0F2F 100%)",
+            background: "linear-gradient(180deg, #0F0F1A 0%, #1a1a2e 50%, #0F0F1A 100%)",
           }}
         />
         {/* Animated Gradient Orbs */}
@@ -121,7 +121,7 @@ export function FreeCourses() {
           }}
           className="absolute bottom-0 left-20 w-96 h-96 rounded-full blur-3xl"
           style={{
-            background: "radial-gradient(circle, #7C3AED 0%, transparent 70%)",
+            background: "radial-gradient(circle, #4B0082 0%, transparent 70%)",
           }}
         />
       </div>
@@ -152,7 +152,7 @@ export function FreeCourses() {
             className="text-4xl md:text-5xl font-bold mb-4"
             style={{
               backgroundImage:
-                "linear-gradient(135deg, #D4AF37 0%, #F4E5A1 100%)",
+                "linear-gradient(135deg, #FFD700 0%, #F4E5A1 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -285,7 +285,7 @@ export function FreeCourses() {
                     </div>
 
                     <div className="flex items-center gap-2">
-                      <BookOpen className="text-[#D4AF37]" size={16} />
+                      <BookOpen className="text-[#FFD700]" size={16} />
                       <span className="text-[#F1F5F9]/70 text-sm">
                         {course.lessons} dars
                       </span>
@@ -299,7 +299,7 @@ export function FreeCourses() {
                     </div>
 
                     <div className="flex items-center gap-2">
-                      <Star className="text-[#D4AF37]" size={16} fill="#D4AF37" />
+                      <Star className="text-[#FFD700]" size={16} fill="#FFD700" />
                       <span className="text-[#F1F5F9]/70 text-sm">
                         {course.rating}
                       </span>
@@ -335,7 +335,7 @@ export function FreeCourses() {
                 <motion.div
                   className="absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"
                   style={{
-                    border: "2px solid #D4AF37",
+                    border: "2px solid #FFD700",
                     boxShadow: "0 0 30px rgba(212, 175, 55, 0.5)",
                   }}
                 />
@@ -347,7 +347,7 @@ export function FreeCourses() {
                 whileHover={{ opacity: 0.3 }}
                 className="absolute -inset-2 rounded-2xl blur-xl -z-10"
                 style={{
-                  background: `linear-gradient(135deg, ${course.color} 0%, #D4AF37 100%)`,
+                  background: `linear-gradient(135deg, ${course.color} 0%, #FFD700 100%)`,
                 }}
               />
             </motion.div>
@@ -359,12 +359,12 @@ export function FreeCourses() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.6, delay: 0.8 }}
-          className="mt-16 max-w-4xl mx-auto p-8 rounded-2xl backdrop-blur-xl border border-[#D4AF37]/30 text-center"
+          className="mt-16 max-w-4xl mx-auto p-8 rounded-2xl backdrop-blur-xl border border-[#FFD700]/30 text-center"
           style={{
             background: "rgba(212, 175, 55, 0.1)",
           }}
         >
-          <h3 className="text-2xl font-bold text-[#D4AF37] mb-3">
+          <h3 className="text-2xl font-bold text-[#FFD700] mb-3">
             📚 Hamma kurslar bepul!
           </h3>
           <p className="text-[#F1F5F9]/80 mb-6">

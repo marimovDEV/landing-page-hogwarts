@@ -25,7 +25,7 @@ export function HeroSection() {
         <div
           className="absolute inset-0"
           style={{
-            background: "linear-gradient(135deg, #0B0F2F 0%, #1a1f4f 50%, #0B0F2F 100%)",
+            background: "linear-gradient(135deg, #0F0F1A 0%, #1a1f4f 50%, #0F0F1A 100%)",
           }}
         />
 
@@ -33,7 +33,7 @@ export function HeroSection() {
         {[...Array(50)].map((_, i) => (
           <motion.div
             key={i}
-            className="absolute w-1 h-1 bg-[#D4AF37] rounded-full"
+            className="absolute w-1 h-1 bg-[#FFD700] rounded-full"
             style={{
               left: `${Math.random() * 100}%`,
               top: `${Math.random() * 100}%`,
@@ -96,11 +96,11 @@ export function HeroSection() {
             className="mb-8 inline-block"
           >
             <div className="flex items-center space-x-2 mb-4">
-              <Sparkles className="text-[#D4AF37]" size={32} />
+              <Sparkles className="text-[#FFD700]" size={32} />
               <span
                 className="text-4xl md:text-5xl font-bold"
                 style={{
-                  backgroundImage: "linear-gradient(135deg, #D4AF37 0%, #F4E5A1 100%)",
+                  backgroundImage: "linear-gradient(135deg, #FFD700 0%, #F4E5A1 100%)",
                   WebkitBackgroundClip: "text",
                   WebkitTextFillColor: "transparent",
                   backgroundClip: "text",
@@ -134,7 +134,7 @@ export function HeroSection() {
                         style={{
                           backgroundImage:
                             globalIndex < letterIndex
-                              ? "linear-gradient(135deg, #D4AF37 0%, #F4E5A1 100%)"
+                              ? "linear-gradient(135deg, #FFD700 0%, #F4E5A1 100%)"
                               : "none",
                           WebkitBackgroundClip: "text",
                           WebkitTextFillColor:
@@ -220,7 +220,7 @@ export function HeroSection() {
                 <div
                   className="text-2xl md:text-3xl font-bold mb-1"
                   style={{
-                    backgroundImage: "linear-gradient(135deg, #D4AF37 0%, #F4E5A1 100%)",
+                    backgroundImage: "linear-gradient(135deg, #FFD700 0%, #F4E5A1 100%)",
                     WebkitBackgroundClip: "text",
                     WebkitTextFillColor: "transparent",
                     backgroundClip: "text",

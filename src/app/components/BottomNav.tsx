@@ -3,7 +3,7 @@ import { Home, Trophy, Plus, MessageSquare, User } from "lucide-react";
 
 export function BottomNav() {
     const navItems = [
-        { icon: Home, label: "Home", href: "#" },
+        { icon: Home, label: "Home", href: "#hero" },
         { icon: Trophy, label: "Olimpiada", href: "#directions" },
         { icon: Plus, label: "Add", href: "https://www.hogwords.uz/auth/register", isAction: true },
         { icon: MessageSquare, label: "Xabar", href: "#footer" },

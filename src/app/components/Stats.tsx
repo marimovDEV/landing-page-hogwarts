@@ -8,7 +8,7 @@ const stats = [
     value: "15,000+",
     label: "O'quvchilar",
     description: "Ekotizimdagi jami faol foydalanuvchilar",
-    color: "#FCA311",
+    color: "#FFD700",
     increase: "+1.2k / oy",
   },
   {
@@ -24,7 +24,7 @@ const stats = [
     value: "800+",
     label: "Mentorlar",
     description: "Sertifikatlangan professional ustozlar",
-    color: "#FCA311",
+    color: "#FFD700",
     increase: "Ekspert tahlili",
   },
   {
@@ -64,7 +64,7 @@ export function Stats() {
         <div
           className="absolute inset-0"
           style={{
-            background: "linear-gradient(180deg, #0B0F2F 0%, #1a1f4f 100%)",
+            background: "linear-gradient(180deg, #0F0F1A 0%, #1a1a2e 100%)",
           }}
         />
 
@@ -72,8 +72,8 @@ export function Stats() {
         <div
           className="absolute inset-0 opacity-10"
           style={{
-            backgroundImage: `linear-gradient(#D4AF37 1px, transparent 1px),
-                            linear-gradient(90deg, #D4AF37 1px, transparent 1px)`,
+            backgroundImage: `linear-gradient(#FFD700 1px, transparent 1px),
+                            linear-gradient(90deg, #FFD700 1px, transparent 1px)`,
             backgroundSize: "50px 50px",
           }}
         />
@@ -121,7 +121,7 @@ export function Stats() {
                 <div
                   className="relative rounded-2xl p-8 backdrop-blur-xl border overflow-hidden"
                   style={{
-                    background: "rgba(15, 23, 42, 0.5)",
+                    background: "rgba(31, 31, 58, 0.5)",
                     borderColor: `${stat.color}40`,
                     boxShadow: `0 8px 32px 0 ${stat.color}20`,
                   }}

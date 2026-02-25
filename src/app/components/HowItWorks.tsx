@@ -7,19 +7,19 @@ const steps = [
     icon: PenTool,
     title: "Ro'yxatdan o'tish",
     description: "Hogwarts ekotizimida o'z profilingizni yarating",
-    color: "#FCA311",
+    color: "#FFD700",
   },
   {
     icon: BookOpen,
     title: "Yo'nalishni tanlang",
     description: "Olimpiada, Kurslar yoki Test bankidan birini tanlang",
-    color: "#3B82F6",
+    color: "#4B0082",
   },
   {
     icon: Trophy,
     title: "Natija va Sertifikat",
     description: "Bilimingizni isbotlang va rasmiy sertifikatga ega bo'ling",
-    color: "#FCA311",
+    color: "#FFD700",
   },
 ];
 
@@ -34,7 +34,7 @@ export function HowItWorks() {
         <div
           className="absolute inset-0"
           style={{
-            background: "linear-gradient(135deg, #0D1B2A 0%, #1a1f4f 100%)",
+            background: "linear-gradient(135deg, #0F0F1A 0%, #1a1a2e 100%)",
           }}
         />
       </div>
@@ -50,7 +50,7 @@ export function HowItWorks() {
           <h2
             className="text-4xl md:text-5xl font-bold mb-4"
             style={{
-              backgroundImage: "linear-gradient(135deg, #FCA311 0%, #FFD700 100%)",
+              backgroundImage: "linear-gradient(135deg, #FFD700 0%, #F4E5A1 100%)",
               WebkitBackgroundClip: "text",
               WebkitTextFillColor: "transparent",
               backgroundClip: "text",
@@ -66,7 +66,7 @@ export function HowItWorks() {
         {/* Timeline */}
         <div className="relative max-w-4xl mx-auto">
           {/* Vertical Line */}
-          <div className="absolute left-8 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-[#D4AF37] via-[#7C3AED] to-[#D4AF37]" />
+          <div className="absolute left-8 md:left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-[#FFD700] via-[#4B0082] to-[#FFD700]" />
 
           {/* Steps */}
           {steps.map((step, index) => {

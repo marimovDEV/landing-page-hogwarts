@@ -17,9 +17,9 @@ const houses = [
         name: "Phoenix",
         subject: "Ingliz tili",
         icon: Zap,
-        color: "#FCA311",
+        color: "#FFD700",
         description: "Xalqaro muloqot va chet tillari chempionlari uchun.",
-        gradient: "linear-gradient(135deg, #B45309 0%, #FCA311 100%)",
+        gradient: "linear-gradient(135deg, #FFD700 0%, #F4E5A1 100%)",
     },
     {
         id: "titan",
@@ -47,11 +47,11 @@ export function HouseSystem() {
     const [selectedHouse, setSelectedHouse] = useState(houses[0]);
 
     return (
-        <section id="houses" className="py-24 relative overflow-hidden bg-[#0D1B2A]">
+        <section id="houses" className="py-24 relative overflow-hidden bg-[#0F0F1A]">
             {/* Background patterns */}
             <div className="absolute inset-0 opacity-5 pointer-events-none">
-                <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#FCA311] rounded-full blur-[150px]" />
-                <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[#3B82F6] rounded-full blur-[150px]" />
+                <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#FFD700] rounded-full blur-[150px]" />
+                <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[#4B0082] rounded-full blur-[150px]" />
             </div>
 
             <div className="container mx-auto px-6 relative z-10">
@@ -85,8 +85,8 @@ export function HouseSystem() {
                                     whileHover={{ scale: 1.02 }}
                                     whileTap={{ scale: 0.98 }}
                                     className={`p-6 rounded-2xl border text-left transition-all duration-300 relative overflow-hidden group ${isSelected
-                                            ? "border-transparent"
-                                            : "border-white/10 bg-white/5 hover:border-white/20"
+                                        ? "border-transparent"
+                                        : "border-white/10 bg-white/5 hover:border-white/20"
                                         }`}
                                     style={{
                                         background: isSelected ? house.gradient : "rgba(255, 255, 255, 0.05)",
